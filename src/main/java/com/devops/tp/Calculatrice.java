@@ -1,8 +1,6 @@
 package com.devops.tp;
 
-/**
- * Classe utilitaire
- */
+
 public class Calculatrice {
 
     public int additionner(int a, int b) {
